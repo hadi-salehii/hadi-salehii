@@ -10,3 +10,6 @@
 <h2>My Expertise</h2>
 <img src="https://skillicons.dev/icons?i=py,git,github,linkedin,pycharm" alt="languages" />
 
+<h2>My Social Network</h2>
+
+
