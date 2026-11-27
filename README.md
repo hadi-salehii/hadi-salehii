@@ -6,6 +6,7 @@
 
 <p>I'm Hadi, in love with programming & AI 💻🤖</p>
 
+</div>
+
 <img src="https://skillicons.dev/icons?i=py,git,github,linkedin,pycharm" alt="languages" />
 
-</div>
