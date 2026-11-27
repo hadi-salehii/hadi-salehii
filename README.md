@@ -4,7 +4,7 @@
 
 <h1><a href="https://instagram.com/YOUR_INSTAGRAM_ID">Hadi-Salehi</a></h1>
 
-<p>I'm Hadi, in love with programming & AI 💻🤖</p>
+<p>I'm Hadi, in love with programming & AI :)</p>
 
 </div>
 
