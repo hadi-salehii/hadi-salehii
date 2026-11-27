@@ -7,6 +7,6 @@
 <p>I'm Hadi, in love with programming & AI :)</p>
 
 </div>
-
+<h1>My Expertise</h1>
 <img src="https://skillicons.dev/icons?i=py,git,github,linkedin,pycharm" alt="languages" />
 
