@@ -9,4 +9,3 @@
 <img src="https://skillicons.dev/icons?i=py,git,github,linkedin,pycharm" alt="languages" />
 
 </div>
-<img src="https://skillicons.dev/icons?i=py,git,github,linkedin,pycharm" alt="languages" />
