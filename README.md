@@ -1,4 +1,9 @@
+
 ## Hi there 👋
+<div align= 'center'>
+<imp src ='./legoHadi.png' alt = 'lego'/>
+  
+</div>
 
 <!--
 **hadi-salehii/hadi-salehii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
