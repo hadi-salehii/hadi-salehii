@@ -13,9 +13,9 @@
 
 ### About Me
 
-- 🐍 Python & Software Development
-- 🤖 Machine Learning & AI
-- 🚀 Building projects and exploring new technologies
+- Python & Software Development
+- Machine Learning & AI
+- Building projects and exploring new technologies
 
 ---
 
